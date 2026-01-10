@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'screens/category_screen.dart';
+import 'package:sovininha/utils/constants.dart';
+import 'routes/app_routes.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,9 +12,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: Constants.applicationName,
       debugShowCheckedModeBanner: false,
-      home: const CategoryScreen(),
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.purpleAccent)),
+      initialRoute: AppRoutes.home,
+      routes: AppRoutes.routes,
     );
   }
 }
